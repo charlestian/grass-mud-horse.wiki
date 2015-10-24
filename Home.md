@@ -19,7 +19,7 @@ Welcome to the grass-mud-horse wiki!
 
 ##栈操作指令 [指令头：草]
   栈用来存储指令调用的参数和结果，元素仅限整数，栈高度不限。
-  ![](http://media.xtwind.com/images/2015/10/25/4114bdb8f6690751ef44b06af361f79c.png)
+  ![](http://media.xtwind.com/images/2015/10/25/1d4082bdfe9fe80ea95c36f69aace78e.png)
 
 ##数学运算指令[指令头：泥草]
   注意，草泥马语没有浮点运算，但是整数运算的精度是无限的。 操作规则：操作时先弹出一个栈元素为运算的右值，再弹出一个为左值，计算后将结果压栈。
